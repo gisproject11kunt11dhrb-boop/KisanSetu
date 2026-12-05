@@ -1,0 +1,43 @@
+# ---------- Secrets & keys (NEVER commit) ----------
+.env
+.env.local
+.env.*.local
+credentials/
+*.pem
+*.key
+*.p12
+# JSON key files (service accounts etc.) — whitelist known project JSON below
+*.json
+!package.json
+!package-lock.json
+!**/package.json
+!**/package-lock.json
+!tsconfig*.json
+!**/tsconfig*.json
+!frontend/public/*.webmanifest
+
+# ---------- Dependencies & builds ----------
+backend/.venv/
+.venv/
+**/__pycache__/
+*.pyc
+.pytest_cache/
+frontend/node_modules/
+node_modules/
+frontend/dist/
+*.tsbuildinfo
+
+# ---------- Local runtime / scratch ----------
+backend/*.db
+backend/*.db-*
+backend/static/pattis/*.png
+!backend/static/pattis/.gitkeep
+*.zip
+.DS_Store
+documents/
+prompt.md
+idea.md
+theme.md
+HOW_TO_RUN_WINDOWS.txt
+READ_ME_FIRST.txt
+.claude/settings.local.json
