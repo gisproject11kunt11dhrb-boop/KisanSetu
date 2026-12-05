@@ -123,7 +123,7 @@ export class VoiceClient {
         this.enqueuePcm(b64ToInt16(evt.data), evt.sample_rate || OUT_RATE);
         break;
       case "interrupted":
-        // CRITICAL barge-in path: flush BEFORE notifying the UI so the agent goes silent immediately.
+        // Flush playback before notifying the UI so the agent goes silent immediately on barge-in.
         this.flushPlayback();
         this.setActivity("interrupted");
         window.clearTimeout(this.interruptTimer);

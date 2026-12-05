@@ -28,8 +28,8 @@ frontend/dist/
 *.tsbuildinfo
 
 # ---------- Local runtime / scratch ----------
-backend/*.db
-backend/*.db-*
+*.db
+*.db-*
 backend/static/pattis/*.png
 !backend/static/pattis/.gitkeep
 *.zip
