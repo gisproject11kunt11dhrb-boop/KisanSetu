@@ -22,3 +22,9 @@ Arithmetic, credit-limit locks, idempotency, and append-only ledger integrity li
 4. Cost & Downtime Safety: Live WebSocket sessions auto-close after `MAX_SESSION_SECONDS` (180s) or 30s idle; `live_request_queue.close()` MUST execute in `finally:`.
 5. Observability: Emit structured events over WebSocket for every tool call (`tool_name`, `args`, `result`, `duration_ms`, `status`), `ttfa_ms` (Time-to-First-Audio), and `interrupted` state.
 6. Coding style: Concise, production-grade Python 3.12 (FastAPI + Pydantic v2 + `google-adk`) and TypeScript React. Zero mock placeholders in core math/policy code. Keep chat replies under 10 lines—just create/edit files and run verification commands.
+
+## Team Collaboration & Sync Protocol
+- At the start of ANY new session, ALWAYS first read `CHANGELOG.md` and run `git log -n 10 --stat` so you know every change made by either teammate before touching code.
+- After completing ANY coding task, ALWAYS append a concise 4-line entry under `## [Unreleased]` in `CHANGELOG.md` (Date, Files Changed, What Changed & Why, Tests Run) and verify `STORAGE_BACKEND=sqlite backend/.venv/bin/pytest -q backend/tests/` passes (plus `npm run build` if `frontend/` changed) before finishing.
+- NEVER weaken `MAX_SESSION_SECONDS` / idle timeout, the credit-limit interlock / HITL guardrails, or the `.gitignore` secret exclusions (`.env`, `credentials/`, `*.json` keys).
+- Teammate onboarding lives in `TEAMMATE_GUIDE.md`; stable rollback point is git tag `v1.0-baseline`.

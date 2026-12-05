@@ -1,5 +1,9 @@
 # 🌾 Kisan-Setu Voice Ledger
 
+> 📌 **Teammates start here:** [**TEAMMATE_GUIDE.md**](TEAMMATE_GUIDE.md) — install, GCP sign-in, launch, offline tests, the 5 live voice scenarios, credit-safety rules and how to push safely.
+>
+> 📝 **What changed recently:** [**CHANGELOG.md**](CHANGELOG.md) — read it before editing; add an entry under `## [Unreleased]` with every commit. Stable rollback tag: `v1.0-baseline`.
+
 **Team Unraveled KD — PS 02**
 
 A zero-UI, vernacular **voice ledger** for Indian APMC mandis and commission agents (*Arhatiyas*). Traders speak naturally in noisy yards — Hindi, Marathi, Gujarati or Hinglish — and Kisan-Setu turns speech into a verified, append-only trade ledger with credit-limit protection and bilingual WhatsApp receipts (*Patti*).
